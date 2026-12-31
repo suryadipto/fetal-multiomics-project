@@ -1,0 +1,7 @@
+resolution,key,number_of_clusters,smallest_cluster,largest_cluster
+0.2,leiden_res_0_20,4,272,668
+0.4,leiden_res_0_40,4,272,668
+0.6,leiden_res_0_60,6,12,641
+0.8,leiden_res_0_80,6,12,624
+1.0,leiden_res_1_00,7,12,581
+1.2,leiden_res_1_20,7,18,536

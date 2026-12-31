@@ -1,0 +1,7 @@
+parameter,value
+n_neighbors,15
+n_pcs,30
+use_rep,X_pca
+metric,euclidean
+method,umap
+random_seed,42

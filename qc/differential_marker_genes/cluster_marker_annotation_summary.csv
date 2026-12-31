@@ -1,0 +1,6 @@
+cluster,n_cells,n_markers_passing_filters,top10_marker_genes,proposed_cell_type,annotation_confidence,notes
+0,415,5,"GFI1, POU4F3, ATOH1, MYO7A, OTOF",,,
+1,272,4,"TOP2A, MKI67, SOX2, GENE0270",,,
+2,656,4,"HES1, JAG1, PROX1, SOX2",,,
+3,317,7,"TUBB3, ISL1, NEUROD1, GENE1058, GENE0597, GENE0124, GENE0737",,,
+4,12,5,"HBA1, HES1, GENE1001, PROX1, GENE0672",,,

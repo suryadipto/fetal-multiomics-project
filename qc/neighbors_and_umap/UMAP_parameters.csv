@@ -1,0 +1,6 @@
+parameter,value
+min_dist,0.5
+spread,1.0
+n_components,2
+initialization,spectral
+random_seed,42

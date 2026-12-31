@@ -1,0 +1,57 @@
+marker_group,gene
+Prosensory/supporting lineage,LFNG
+Otic epithelium,EPCAM
+Otic epithelium,KRT8
+Otic epithelium,KRT18
+Otic epithelium,KRT19
+Otic epithelium,CLDN4
+Neuronal lineage,SNAP25
+Neuronal lineage,STMN2
+Neuronal lineage,NEFL
+Neuronal lineage,PRPH
+Glial/Schwann lineage,SOX10
+Glial/Schwann lineage,PLP1
+Glial/Schwann lineage,MPZ
+Glial/Schwann lineage,PMP22
+Glial/Schwann lineage,S100B
+Mesenchymal/stromal,COL1A1
+Mesenchymal/stromal,COL1A2
+Mesenchymal/stromal,DCN
+Mesenchymal/stromal,LUM
+Mesenchymal/stromal,COL3A1
+Endothelial,PECAM1
+Endothelial,VWF
+Endothelial,EMCN
+Endothelial,KDR
+Endothelial,CLDN5
+Pericyte/smooth muscle,RGS5
+Pericyte/smooth muscle,PDGFRB
+Pericyte/smooth muscle,CSPG4
+Pericyte/smooth muscle,ACTA2
+Pericyte/smooth muscle,TAGLN
+Myeloid/immune,PTPRC
+Myeloid/immune,TYROBP
+Myeloid/immune,LST1
+Myeloid/immune,AIF1
+Myeloid/immune,FCER1G
+Lymphoid,PTPRC
+Lymphoid,CD3D
+Lymphoid,CD3E
+Lymphoid,NKG7
+Lymphoid,GNLY
+Melanocytic/intermediate lineage,MITF
+Melanocytic/intermediate lineage,PMEL
+Melanocytic/intermediate lineage,DCT
+Melanocytic/intermediate lineage,MLANA
+Melanocytic/intermediate lineage,KCNJ10
+Strial marginal-cell lineage,KCNQ1
+Strial marginal-cell lineage,KCNE1
+Strial marginal-cell lineage,SLC12A2
+Strial marginal-cell lineage,ATP1B1
+Strial basal-cell lineage,CLDN11
+Strial basal-cell lineage,TJP1
+Erythroid,ALAS2
+Erythroid,GYPA
+Cycling,CENPF
+Cycling,UBE2C
+Cycling,TYMS

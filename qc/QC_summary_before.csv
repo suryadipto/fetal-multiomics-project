@@ -1,0 +1,4 @@
+sample,stage,n_cells,n_genes,median_total_counts,median_genes_per_cell,median_pct_mt,median_pct_ribo,median_doublet_score
+replicate_1,before_QC,650,1210,1782.0,521.0,0.881025,5.3960094,0.05241935483870968
+replicate_2,before_QC,700,1210,2300.0,569.0,0.9005078,5.448531,0.05241935483870968
+replicate_3,before_QC,600,1210,1434.0,478.0,0.85883987,5.4189205,0.0646766169154229

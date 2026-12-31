@@ -1,0 +1,78 @@
+marker_panel,missing_gene
+Hair-cell program,PCDH15
+Hair-cell program,USH1C
+Otic/supporting epithelium,LFNG
+Otic/supporting epithelium,LGR5
+Otic/supporting epithelium,S100A1
+General epithelium,EPCAM
+General epithelium,KRT8
+General epithelium,KRT18
+General epithelium,KRT19
+General epithelium,CLDN4
+General epithelium,CLDN10
+Spiral ganglion neurons,SNAP25
+Spiral ganglion neurons,STMN2
+Spiral ganglion neurons,NEFL
+Spiral ganglion neurons,NEFM
+Spiral ganglion neurons,PRPH
+Schwann/glial cells,SOX10
+Schwann/glial cells,S100B
+Schwann/glial cells,PLP1
+Schwann/glial cells,MPZ
+Schwann/glial cells,SLC1A3
+Schwann/glial cells,FABP7
+Mesenchymal/fibroblast,COL1A1
+Mesenchymal/fibroblast,COL1A2
+Mesenchymal/fibroblast,COL3A1
+Mesenchymal/fibroblast,DCN
+Mesenchymal/fibroblast,LUM
+Mesenchymal/fibroblast,COL6A1
+Mesenchymal/fibroblast,PDGFRA
+Endothelial,PECAM1
+Endothelial,VWF
+Endothelial,EMCN
+Endothelial,KDR
+Endothelial,ESAM
+Endothelial,CLDN5
+Endothelial,RAMP2
+Pericyte/vascular smooth muscle,RGS5
+Pericyte/vascular smooth muscle,PDGFRB
+Pericyte/vascular smooth muscle,CSPG4
+Pericyte/vascular smooth muscle,MCAM
+Pericyte/vascular smooth muscle,ACTA2
+Pericyte/vascular smooth muscle,TAGLN
+Pericyte/vascular smooth muscle,MYL9
+Macrophage/myeloid,PTPRC
+Macrophage/myeloid,TYROBP
+Macrophage/myeloid,LST1
+Macrophage/myeloid,AIF1
+Macrophage/myeloid,FCER1G
+Macrophage/myeloid,C1QA
+Macrophage/myeloid,C1QB
+Macrophage/myeloid,C1QC
+Lymphoid,PTPRC
+Lymphoid,CD3D
+Lymphoid,CD3E
+Lymphoid,TRBC1
+Lymphoid,NKG7
+Lymphoid,GNLY
+Melanocyte/intermediate-cell program,MITF
+Melanocyte/intermediate-cell program,MLANA
+Melanocyte/intermediate-cell program,PMEL
+Melanocyte/intermediate-cell program,DCT
+Melanocyte/intermediate-cell program,TYR
+Melanocyte/intermediate-cell program,KCNJ10
+Strial marginal-cell program,KCNQ1
+Strial marginal-cell program,KCNE1
+Strial marginal-cell program,SLC12A2
+Strial marginal-cell program,ATP1B1
+Strial marginal-cell program,CLDN10
+Strial basal-cell program,CLDN11
+Strial basal-cell program,KRT5
+Strial basal-cell program,KRT14
+Strial basal-cell program,TP63
+Erythroid,ALAS2
+Erythroid,GYPA
+Cycling cells,CENPF
+Cycling cells,UBE2C
+Cycling cells,TYMS

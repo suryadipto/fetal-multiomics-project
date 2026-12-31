@@ -1,0 +1,87 @@
+marker_group,gene
+General hair cells,CIB3
+Developing hair cells,GPX2
+Inner hair-cell biased,CALB2
+Inner hair-cell biased,CABP2
+Outer hair-cell biased,SLC26A5
+Outer hair-cell biased,KCNQ4
+Outer hair-cell biased,INSM1
+Outer hair-cell biased,BCL11B
+Prosensory cells,LGR5
+Prosensory cells,LFNG
+Prosensory cells,CDKN1B
+Pillar/Deiters-like supporting,S100A1
+Pillar/Deiters-like supporting,GJB2
+Pillar/Deiters-like supporting,GJB6
+Inner phalangeal/border-like,SLC1A3
+Inner phalangeal/border-like,S100A6
+Inner phalangeal/border-like,FABP7
+Other otic epithelial,EPCAM
+Other otic epithelial,KRT8
+Other otic epithelial,KRT18
+Other otic epithelial,KRT19
+Other otic epithelial,CLDN4
+Spiral ganglion neurons,SNAP25
+Spiral ganglion neurons,STMN2
+Spiral ganglion neurons,NEFL
+Spiral ganglion neurons,NEFM
+Spiral ganglion neurons,PRPH
+Schwann cells,SOX10
+Schwann cells,MPZ
+Schwann cells,PMP22
+Schwann cells,PLP1
+Schwann cells,S100B
+Fibroblast/fibrocyte,COL1A1
+Fibroblast/fibrocyte,COL1A2
+Fibroblast/fibrocyte,COL3A1
+Fibroblast/fibrocyte,DCN
+Fibroblast/fibrocyte,LUM
+Fibroblast/fibrocyte,COL6A1
+Fibroblast/fibrocyte,PDGFRA
+Endothelial cells,PECAM1
+Endothelial cells,VWF
+Endothelial cells,EMCN
+Endothelial cells,KDR
+Endothelial cells,ESAM
+Endothelial cells,CLDN5
+Endothelial cells,RAMP2
+Pericytes,RGS5
+Pericytes,PDGFRB
+Pericytes,CSPG4
+Pericytes,MCAM
+Pericytes,DES
+Vascular smooth muscle,ACTA2
+Vascular smooth muscle,TAGLN
+Vascular smooth muscle,MYL9
+Vascular smooth muscle,MYH11
+Vascular smooth muscle,CNN1
+Macrophages,PTPRC
+Macrophages,TYROBP
+Macrophages,LST1
+Macrophages,AIF1
+Macrophages,FCER1G
+Macrophages,C1QA
+Macrophages,C1QB
+Macrophages,C1QC
+T/NK cells,PTPRC
+T/NK cells,CD3D
+T/NK cells,CD3E
+T/NK cells,TRBC1
+T/NK cells,NKG7
+T/NK cells,GNLY
+Strial intermediate-like,KCNJ10
+Strial intermediate-like,MITF
+Strial intermediate-like,PMEL
+Strial intermediate-like,DCT
+Strial intermediate-like,MLANA
+Strial marginal-like,KCNQ1
+Strial marginal-like,KCNE1
+Strial marginal-like,SLC12A2
+Strial marginal-like,ATP1B1
+Strial basal-like,CLDN11
+Strial basal-like,TJP1
+Erythroid cells,ALAS2
+Erythroid cells,GYPA
+Cycling cells,CENPF
+Cycling cells,UBE2C
+Cycling cells,TYMS

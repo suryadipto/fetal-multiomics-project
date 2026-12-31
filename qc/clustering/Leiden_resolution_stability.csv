@@ -1,0 +1,6 @@
+resolution_a,resolution_b,cluster_key_a,cluster_key_b,adjusted_rand_index
+0.2,0.4,leiden_res_0_20,leiden_res_0_40,1.0
+0.4,0.6,leiden_res_0_40,leiden_res_0_60,0.968749877937014
+0.6,0.8,leiden_res_0_60,leiden_res_0_80,0.9790210442968991
+0.8,1.0,leiden_res_0_80,leiden_res_1_00,0.9508404494560853
+1.0,1.2,leiden_res_1_00,leiden_res_1_20,0.947402772539233
